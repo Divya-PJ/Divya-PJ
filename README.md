@@ -17,7 +17,7 @@
 ```json
 {
   "name": "Divya Pullan James",
-  "title": "Aspiring Data Scientist | MSc Data Science Student",
+  "title": "Data Analyst",
   "interests": [
     "Data Analysis",
     "Machine Learning Engineering",
